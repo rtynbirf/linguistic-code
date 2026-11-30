@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/linguistic-code"><img src="banner.png" width="100%" alt="linguistic-code — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/linguistic-code@main/repo-muse.svg" width="100%" alt="Муза linguistic-code: мастерская СИНТАКС-ДРЕВО, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 33 | 8 | 46 | 2026-11-28 | 1 |
+| 38 | 11 | 60 | 2026-11-30 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# linguistic-code
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/linguistic-code"><img src="banner.png" width="100%" alt="linguistic-code — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # linguistic-code
 
